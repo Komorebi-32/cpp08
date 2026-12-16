@@ -3,3 +3,6 @@
 easyPeasyMate
 spanThatShit
 zombieComeback
+# Compiled object files
+*.o
+obj/
