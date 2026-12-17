@@ -51,7 +51,7 @@ Failed: 0
 
 ### How AI was used
 
-- Writing test suites: the prompt is in [`42-cpp-test-assistant.prompt.md`](42-cpp-test-assistant.prompt.md). It asks the assistant to test the code without correcting it.
+- AI was used as a teaching assistant. Apart from some rare boilerplate, the code of the exercises was not generated with AI.
+- It also helped to write the test suites. The prompt is in [`42-cpp-test-assistant.prompt.md`](42-cpp-test-assistant.prompt.md). It asks the assistant to test the code without correcting it.
+- Claude (Anthropic) fixed one line of the tests of exercise 02, which did not compile with clang.
 - This README was drafted with Claude (Anthropic) from the source code and the subject.
-
-<!-- TODO (bkaras-g): the 42 subject asks how AI was used, for which tasks and which parts. Complete this section before merging. -->
