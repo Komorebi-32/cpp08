@@ -211,7 +211,9 @@ void runStackAndCopyTest()
     expectEqual("copy-assigned contents",
                 rangeToString(assignedCopy.begin(), assignedCopy.end()),
                 std::string("10 20 30"));
-    assignedCopy = assignedCopy;
+    // Assign through a reference: clang rejects a direct self-assignment with -Werror
+    MutantStack<int> &sameStack = assignedCopy;
+    assignedCopy = sameStack;
     expectEqual("contents after self-assignment",
                 rangeToString(assignedCopy.begin(), assignedCopy.end()),
                 std::string("10 20 30"));
